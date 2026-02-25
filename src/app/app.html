@@ -1,0 +1,37 @@
+<!-- ===== ULTRA ANIMATED GLASS NAVBAR ===== -->
+<!-- Glass Animated Navbar -->
+<nav class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-white/10 border-b border-white/20 shadow-xl">
+
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <h1 class="text-2xl font-extrabold tracking-widest text-white drop-shadow-lg">
+      <span class="text-pink-500">MANISH</span>.DEV
+    </h1>
+
+    <!-- Menu -->
+    <div class="flex gap-10 text-white font-semibold">
+
+      <!-- Home -->
+      <a
+        routerLink="/"
+        routerLinkActive="activeLink"
+        [routerLinkActiveOptions]="{exact:true}"
+        class="navLink">
+        Home
+      </a>
+
+      <!-- Contact -->
+      <a
+        routerLink="/contact"
+        routerLinkActive="activeLink"
+        class="navLink">
+        Contact
+      </a>
+
+    </div>
+
+  </div>
+</nav>
+
+<router-outlet />
